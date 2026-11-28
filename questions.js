@@ -14,7 +14,12 @@ window.TOPICS = {
   'Small intestine, liver, gallbladder & pancreas': 'villi/columnar epithelium, lactase after gastroenteritis, liver lobule & portal triad, bile path, codeine path, pancreatitis jaundice.',
   'Kidney anatomy & blood flow': 'the 9 key kidney parts, the arterial sequence aorta → afferent arteriole, matching veins, blockage pressure effects.',
   'Kidney diseases': 'the 8 presentation diseases — which kidney region each hits, cause, key symptom, treatment.',
-  'Bladder & urethra': 'detrusor and sphincters, male vs female urethra, UTIs in females, BPH in older males.'
+  'Bladder & urethra': 'detrusor and sphincters, male vs female urethra, UTIs in females, BPH in older males.',
+  'Reproductive anatomy (male & female)': 'male and female diagram labels, testis and ovary structure, uterine wall layers, follicle stages on the slides.',
+  'Mitosis, meiosis & gametogenesis': 'mitosis vs meiosis table, spermatogenesis and oogenesis stages, ploidy, polar bodies, when meiosis arrests and resumes.',
+  'Sperm & egg pathways and contraception': 'the path of sperm and of the fertilized egg, how each contraceptive works, typical failure rates, the six case studies.',
+  'Fertilization, cortical reaction & homologues': 'calcium, proteases and peroxidases in the block to polyspermy, the sperm-count graph, male/female homologues and their embryonic origins.',
+  'Germ layers, early development & pregnancy': 'what each germ layer forms, cell lineages, zygote to blastocyst order, cleavage, the pregnancy and labor vocabulary.'
 };
 
 window.QUESTIONS = [
@@ -4105,5 +4110,1251 @@ window.QUESTIONS = [
    "Keratinized stratified squamous, which resists acidic urine wear"
   ],
   "why": "Its cells flatten when the bladder is stretched and look rounded when it is empty."
+ },
+ {
+  "id": "q32hoqjp",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "Which male structure stores sperm while they mature and gain the ability to swim?",
+  "a": "Epididymis",
+  "d": [
+   "Seminal vesicle",
+   "Prostate gland",
+   "Ductus deferens",
+   "Bulbourethral gland",
+   "Seminiferous tubule"
+  ],
+  "why": "Sperm leave the testis immature. They finish maturing and are stored in the epididymis, the comma-shaped organ on the back of the testis."
+ },
+ {
+  "id": "q8gifdtp",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "Which erectile body surrounds the spongy urethra and expands at its tip to form the glans penis?",
+  "a": "Corpus spongiosum",
+  "d": [
+   "Corpus cavernosum",
+   "Prepuce",
+   "Tunica albuginea",
+   "Bulbourethral gland",
+   "Ductus deferens"
+  ],
+  "why": "The single corpus spongiosum carries the urethra and ends as the glans. The paired corpora cavernosa lie above it."
+ },
+ {
+  "id": "qdpsc7g3",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "On the testis diagram, which tightly coiled tubes are packed inside each lobule and are the site of sperm production?",
+  "a": "Seminiferous tubules",
+  "d": [
+   "Efferent ductules",
+   "Rete testis",
+   "Ductus deferens",
+   "Ejaculatory ducts",
+   "Epididymal ducts"
+  ],
+  "why": "Each lobule of the testis holds coiled seminiferous tubules, where spermatogenesis takes place."
+ },
+ {
+  "id": "q8dz7m2z",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "On the testis diagram, where do the efferent ductules carry sperm?",
+  "a": "From the rete testis into the head of the epididymis",
+  "d": [
+   "From the epididymis into the ductus deferens",
+   "From the seminiferous tubules to the urethra",
+   "From the ductus deferens into the prostate",
+   "From the seminal vesicle to the ejaculatory duct",
+   "From the testis lobules directly to the scrotum"
+  ],
+  "why": "Seminiferous tubules drain into the rete testis, and the efferent ductules carry sperm from there into the epididymis."
+ },
+ {
+  "id": "qa3xxaux",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "What are the three layers of the uterine wall, from outermost to innermost?",
+  "a": "Perimetrium, myometrium, endometrium",
+  "d": [
+   "Endometrium, myometrium, perimetrium",
+   "Myometrium, perimetrium, endometrium",
+   "Perimetrium, endometrium, myometrium",
+   "Endometrium, perimetrium, myometrium",
+   "Myometrium, endometrium, perimetrium"
+  ],
+  "why": "Peri- means around (outer serous layer), myo- means muscle (middle), endo- means within (inner lining)."
+ },
+ {
+  "id": "q1g9hwfx",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "Which layer of the uterus is partly shed during menstruation and is where an embryo implants?",
+  "a": "Endometrium",
+  "d": [
+   "Myometrium",
+   "Perimetrium",
+   "Cervix",
+   "Peritoneum",
+   "Fimbriae"
+  ],
+  "why": "The endometrium is the inner mucosal lining. Its functional layer builds up each cycle and is shed if no implantation occurs."
+ },
+ {
+  "id": "q8gwddb8",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "Which finger-like projections at the open end of the uterine tube sweep the ovulated oocyte into the tube?",
+  "a": "Fimbriae",
+  "d": [
+   "Cilia",
+   "Ovarian ligaments",
+   "Endometrial glands",
+   "Labia minora",
+   "Villi"
+  ],
+  "why": "The tube is not attached to the ovary. The fimbriae drape over it and sweep the oocyte in at ovulation."
+ },
+ {
+  "id": "q7djmcqp",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "On the female lateral view, what is the rectouterine pouch?",
+  "a": "The peritoneal recess between the uterus and the rectum",
+  "d": [
+   "The peritoneal recess between the uterus and the bladder",
+   "The narrow canal that runs through the cervix",
+   "The domed top of the uterus above the tubes",
+   "The space enclosed by the labia minora",
+   "The funnel of the uterine tube near the ovary"
+  ],
+  "why": "The peritoneum dips between the uterus and rectum to form the rectouterine pouch, the lowest point of the female pelvic cavity."
+ },
+ {
+  "id": "q31sk6nn",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "Which part of the uterus is the narrow lower neck that opens into the vagina?",
+  "a": "Cervix",
+  "d": [
+   "Fundus",
+   "Infundibulum",
+   "Vestibule",
+   "Endometrium",
+   "Isthmus"
+  ],
+  "why": "The cervix is the inferior neck of the uterus. It projects into the top of the vagina."
+ },
+ {
+  "id": "q19l62ld",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "On the testis slide, which cells lie in the spaces between the seminiferous tubules and secrete testosterone?",
+  "a": "Leydig (interstitial) cells",
+  "d": [
+   "Sertoli (sustentacular) cells",
+   "Spermatogonia",
+   "Spermatids",
+   "Granulosa cells",
+   "Primary spermatocytes"
+  ],
+  "why": "Leydig cells sit in the interstitial tissue between tubules and make testosterone. Sertoli cells are inside the tubules and support developing sperm."
+ },
+ {
+  "id": "qc1mjo8h",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "On the ovary slide, which follicle is the largest and has a big fluid-filled antrum?",
+  "a": "Graafian follicle",
+  "d": [
+   "Primordial follicle",
+   "Primary follicle",
+   "Corpus albicans",
+   "Corpus luteum",
+   "Secondary oocyte"
+  ],
+  "why": "The mature Graafian (vesicular) follicle has a large antrum and bulges from the surface of the ovary just before ovulation."
+ },
+ {
+  "id": "qo0kx98g",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "What does a primordial follicle look like on the ovary slide?",
+  "a": "A primary oocyte ringed by one layer of flat cells",
+  "d": [
+   "A primary oocyte ringed by several cuboidal layers",
+   "A large follicle with a fluid-filled antrum",
+   "A yellow gland left behind after ovulation",
+   "A white scar left by an old corpus luteum",
+   "A secondary oocyte floating free of the ovary"
+  ],
+  "why": "Primordial follicles are the smallest: one flat (squamous) layer of follicle cells around a primary oocyte, clustered in the outer cortex."
+ },
+ {
+  "id": "q6vpb4m1",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "What does the ruptured follicle become after ovulation?",
+  "a": "The corpus luteum, which secretes progesterone",
+  "d": [
+   "The corpus albicans, which secretes estrogen",
+   "A primordial follicle, which starts over",
+   "The endometrium, which secretes hCG",
+   "A Graafian follicle, which secretes FSH",
+   "The fimbriae, which secrete oxytocin"
+  ],
+  "why": "The emptied follicle becomes the corpus luteum, which secretes progesterone (and estrogen) to maintain the endometrium. It later scars into the corpus albicans."
+ },
+ {
+  "id": "q1zrw10d",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "Which glands contribute most of the volume of semen, a fructose-rich fluid?",
+  "a": "Seminal vesicles",
+  "d": [
+   "Prostate gland",
+   "Bulbourethral glands",
+   "Testes",
+   "Epididymides",
+   "Bartholin's glands"
+  ],
+  "why": "The seminal vesicles make about 60–70% of semen volume. The prostate adds most of the rest; sperm are only a small fraction."
+ },
+ {
+  "id": "qdcw3g6n",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "Which thick smooth-muscle layer of the uterus contracts during labor?",
+  "a": "Myometrium",
+  "d": [
+   "Endometrium",
+   "Perimetrium",
+   "Detrusor",
+   "Cervical canal",
+   "Trophoblast"
+  ],
+  "why": "The myometrium is the muscular middle layer. Oxytocin makes it contract during labor."
+ },
+ {
+  "id": "qbpm00iw",
+  "topic": "Reproductive anatomy (male & female)",
+  "q": "On the posterior view of the female system, what does the ovarian ligament connect?",
+  "a": "The ovary to the side of the uterus",
+  "d": [
+   "The ovary to the lateral pelvic wall",
+   "The uterus to the anterior body wall",
+   "The uterine tube to its fimbriae",
+   "The cervix to the sacrum",
+   "The ovary to the urinary bladder"
+  ],
+  "why": "The ovarian ligament anchors the ovary medially to the uterus. The suspensory ligament attaches it to the pelvic wall."
+ },
+ {
+  "id": "qbza8gg8",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "What does one round of mitosis produce?",
+  "a": "Two genetically identical diploid cells",
+  "d": [
+   "Four genetically different haploid cells",
+   "Two genetically different haploid cells",
+   "Four genetically identical diploid cells",
+   "One diploid cell and one polar body",
+   "Two haploid cells and two polar bodies"
+  ],
+  "why": "Mitosis makes two identical diploid daughter cells for growth and tissue repair."
+ },
+ {
+  "id": "q7rvkmnz",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "What does meiosis produce from one diploid cell?",
+  "a": "Four genetically different haploid cells",
+  "d": [
+   "Two genetically identical diploid cells",
+   "Two genetically different diploid cells",
+   "Four genetically identical diploid cells",
+   "Four genetically identical haploid cells",
+   "Eight genetically different haploid cells"
+  ],
+  "why": "Meiosis has two divisions and yields four haploid cells that differ genetically because of crossing over and independent assortment."
+ },
+ {
+  "id": "q7za5g2q",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "How many times is DNA replicated during meiosis?",
+  "a": "Once, before meiosis I only",
+  "d": [
+   "Twice, before meiosis I and before meiosis II",
+   "Once, between meiosis I and meiosis II",
+   "Never, because gametes are haploid",
+   "Twice, both times during meiosis II",
+   "Once, after cytokinesis is complete"
+  ],
+  "why": "DNA replicates once in the S phase before meiosis I. There is no replication between meiosis I and II, which is why the chromosome number is halved."
+ },
+ {
+  "id": "q1u1g32m",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "How do mitosis and meiosis compare in the number of nuclear divisions?",
+  "a": "One in mitosis, two in meiosis",
+  "d": [
+   "Two in mitosis, one in meiosis",
+   "One in mitosis, one in meiosis",
+   "Two in mitosis, two in meiosis",
+   "One in mitosis, four in meiosis",
+   "Two in mitosis, four in meiosis"
+  ],
+  "why": "Mitosis has a single division giving 2 cells. Meiosis has two divisions (meiosis I and II) giving 4 cells."
+ },
+ {
+  "id": "q41qsc6r",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "Where in the body does meiosis take place?",
+  "a": "Only in germ cells of the gonads",
+  "d": [
+   "In all somatic cells during growth",
+   "Only in skin and bone marrow stem cells",
+   "In the uterus just after fertilization",
+   "Only in the epididymis and uterine tubes",
+   "In any cell that is repairing a tissue"
+  ],
+  "why": "Somatic cells divide by mitosis. Only germ cells in the gonads undergo meiosis to make gametes."
+ },
+ {
+  "id": "qdjdaruw",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "How are chromosomes arranged at metaphase I of meiosis, unlike metaphase of mitosis?",
+  "a": "Homologous pairs line up side by side",
+  "d": [
+   "Single chromosomes line up in one file",
+   "Sister chromatids pull apart to the poles",
+   "Chromosomes decondense into chromatin",
+   "Homologous pairs fuse permanently",
+   "Chromatids line up without centromeres"
+  ],
+  "why": "In metaphase I homologous pairs (tetrads) line up together at the equator. In mitosis, individual chromosomes line up single file."
+ },
+ {
+  "id": "qa8116o0",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "On the spermatogenesis diagram, which diploid cell sits on the basement membrane and divides by mitosis?",
+  "a": "Spermatogonium",
+  "d": [
+   "Primary spermatocyte",
+   "Secondary spermatocyte",
+   "Spermatid",
+   "Spermatozoon",
+   "Sertoli cell"
+  ],
+  "why": "Spermatogonia are the stem cells at the outer edge of the tubule. Mitosis keeps one as a stem cell and sends the other on to become a primary spermatocyte."
+ },
+ {
+  "id": "q4i0hipv",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "Which is the first haploid cell formed in spermatogenesis?",
+  "a": "Secondary spermatocyte",
+  "d": [
+   "Primary spermatocyte",
+   "Type A spermatogonium",
+   "Early spermatid",
+   "Mature spermatozoon",
+   "Sertoli cell"
+  ],
+  "why": "The diploid primary spermatocyte completes meiosis I to give two haploid secondary spermatocytes. Meiosis II then makes spermatids."
+ },
+ {
+  "id": "qcp0sbm4",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "What happens during spermiogenesis?",
+  "a": "Spermatids reshape into spermatozoa with no cell division",
+  "d": [
+   "Spermatogonia divide by mitosis at the basement membrane",
+   "Primary spermatocytes complete meiosis I",
+   "Secondary spermatocytes complete meiosis II",
+   "Sperm gain their motility inside the epididymis",
+   "Mature sperm are released during ejaculation"
+  ],
+  "why": "Spermiogenesis is remodeling only: round spermatids grow a tail, form an acrosome and shed cytoplasm to become spermatozoa."
+ },
+ {
+  "id": "q81ne1am",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "On the oogenesis diagram, which cell is already present before birth and stays arrested in prophase I for years?",
+  "a": "Primary oocyte",
+  "d": [
+   "Oogonium",
+   "Secondary oocyte",
+   "Ovum",
+   "First polar body",
+   "Zygote"
+  ],
+  "why": "Oogonia divide by mitosis before birth and become primary oocytes, which pause in prophase I until puberty or later."
+ },
+ {
+  "id": "q7hyi6vp",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "What exactly is released from the ovary at ovulation?",
+  "a": "A secondary oocyte arrested in metaphase II",
+  "d": [
+   "A primary oocyte arrested in prophase I",
+   "A mature ovum that has finished meiosis II",
+   "An oogonium that has not begun meiosis",
+   "A diploid zygote that is ready to implant",
+   "A first polar body holding most cytoplasm"
+  ],
+  "why": "Meiosis I finishes just before ovulation. The ovulated cell is a secondary oocyte paused in metaphase II."
+ },
+ {
+  "id": "q2pbvfgj",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "When does the secondary oocyte complete meiosis II?",
+  "a": "Only if a sperm penetrates it",
+  "d": [
+   "At ovulation in each cycle",
+   "Before birth, in the fetal ovary",
+   "At puberty, all oocytes at once",
+   "During implantation in the uterus",
+   "When the corpus luteum forms"
+  ],
+  "why": "Sperm entry triggers completion of meiosis II, producing the ovum and the second polar body. An unfertilized oocyte never finishes meiosis."
+ },
+ {
+  "id": "q5b2yyxp",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "What is the purpose of the polar bodies formed in oogenesis?",
+  "a": "They discard the extra set of chromosomes",
+  "d": [
+   "They become backup eggs that can also be fertilized",
+   "They nourish the oocyte until implantation occurs",
+   "They form the zona pellucida around the oocyte",
+   "They secrete the hormones that trigger ovulation",
+   "They develop into the cells of the corpus luteum"
+  ],
+  "why": "Unequal division sends half the chromosomes into a tiny polar body, leaving nearly all the cytoplasm and nutrients in one large cell."
+ },
+ {
+  "id": "q727sx4z",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "How many functional gametes come from one primary spermatocyte and from one primary oocyte?",
+  "a": "Four sperm; one ovum",
+  "d": [
+   "Four sperm; four ova",
+   "Two sperm; one ovum",
+   "One sperm; four ova",
+   "Two sperm; two ova",
+   "Eight sperm; two ova"
+  ],
+  "why": "Spermatogenesis gives four equal sperm. Oogenesis gives one ovum; the other products are polar bodies that degenerate."
+ },
+ {
+  "id": "q8lr8uts",
+  "topic": "Mitosis, meiosis & gametogenesis",
+  "q": "What is the chromosome number of a human zygote?",
+  "a": "Diploid (2n), 46 chromosomes",
+  "d": [
+   "Haploid (n), 23 chromosomes",
+   "Diploid (2n), 23 chromosomes",
+   "Haploid (n), 46 chromosomes",
+   "Triploid (3n), 69 chromosomes",
+   "Tetraploid (4n), 92 chromosomes"
+  ],
+  "why": "A haploid sperm (23) and a haploid ovum (23) fuse to restore the diploid number of 46."
+ },
+ {
+  "id": "q52wz5fv",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Which is the correct path of sperm from where they are made until they leave the male body?",
+  "a": "Testis → epididymis → ductus deferens → ejaculatory duct → urethra",
+  "d": [
+   "Testis → ductus deferens → epididymis → ejaculatory duct → urethra",
+   "Testis → epididymis → urethra → ductus deferens → ejaculatory duct",
+   "Epididymis → testis → ductus deferens → urethra → ejaculatory duct",
+   "Testis → epididymis → ductus deferens → ureter → urinary bladder",
+   "Testis → epididymis → ejaculatory duct → ductus deferens → urethra"
+  ],
+  "why": "Sperm do not pass through the seminal vesicle. Its duct joins the ductus deferens to form the ejaculatory duct, which empties into the urethra in the prostate."
+ },
+ {
+  "id": "qbi9er6d",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "How is the ejaculatory duct formed?",
+  "a": "The ductus deferens joins the duct of the seminal vesicle",
+  "d": [
+   "The epididymis joins the duct of the bulbourethral gland",
+   "The two ductus deferentes join each other at the midline",
+   "The prostatic urethra joins the membranous urethra",
+   "The rete testis joins the efferent ductules",
+   "The ureter joins the duct of the prostate gland"
+  ],
+  "why": "Behind the bladder each ductus deferens meets a seminal vesicle duct. The short ejaculatory duct runs through the prostate to the urethra."
+ },
+ {
+  "id": "q8wmtn7b",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Which path do sperm take through the female tract to reach the egg?",
+  "a": "Vagina → cervix → uterus → uterine tube",
+  "d": [
+   "Vagina → uterus → cervix → uterine tube",
+   "Vagina → cervix → uterine tube → uterus",
+   "Cervix → vagina → uterus → uterine tube",
+   "Vagina → urethra → uterus → uterine tube",
+   "Vagina → cervix → uterus → ovary"
+  ],
+  "why": "Sperm swim through the cervix and uterus into the uterine tube, where they meet the oocyte. They do not travel on to the ovary."
+ },
+ {
+  "id": "q9ik8m0y",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Where does fertilization usually take place?",
+  "a": "In the uterine tube (ampulla)",
+  "d": [
+   "On the surface of the ovary",
+   "In the body of the uterus",
+   "In the cervical canal",
+   "In the fimbriae before pickup",
+   "In the upper part of the vagina"
+  ],
+  "why": "The oocyte is fertilized in the wide ampulla of the uterine tube, usually within a day of ovulation."
+ },
+ {
+  "id": "qu5v1wgj",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Which path does the fertilized egg follow to reach the place where it implants?",
+  "a": "Uterine tube → uterus → implants in the endometrium",
+  "d": [
+   "Ovary → uterus → implants in the myometrium",
+   "Uterine tube → cervix → implants in the vagina",
+   "Uterus → uterine tube → implants in the ovary",
+   "Uterine tube → uterus → implants in the perimetrium",
+   "Ovary → uterine tube → implants in the cervix"
+  ],
+  "why": "The zygote divides as cilia and peristalsis move it down the tube. It reaches the uterus as a blastocyst and implants in the endometrium."
+ },
+ {
+  "id": "q9mjpbzz",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "How does a male condom prevent pregnancy?",
+  "a": "A barrier traps semen so sperm never enter the vagina",
+  "d": [
+   "A chemical kills or immobilizes sperm in the vagina",
+   "Hormones suppress FSH and LH so no egg is released",
+   "A dome covers the cervix and stays in for 6 hours",
+   "A device in the uterus blocks fertilization for years",
+   "A cut in the ductus deferens keeps sperm out of semen"
+  ],
+  "why": "The condom is a barrier method worn on the penis. Typical-use failure is about 13% because it can break or slip."
+ },
+ {
+  "id": "q44wzchu",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Which methods from the contraceptive table also protect against sexually transmitted infections?",
+  "a": "Male and internal condoms",
+  "d": [
+   "Copper and hormonal IUDs",
+   "Combined oral pill and implant",
+   "Diaphragm and cervical cap",
+   "Spermicide used on its own",
+   "Vasectomy and tubal ligation"
+  ],
+  "why": "Only condoms give a barrier against STIs. Every other method prevents pregnancy only."
+ },
+ {
+  "id": "q1pocdmz",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "How does the combined oral contraceptive pill prevent pregnancy?",
+  "a": "Estrogen and progestin suppress FSH and LH, so no ovulation",
+  "d": [
+   "Nonoxynol-9 kills or immobilizes sperm near the cervix",
+   "Copper ions make the uterus hostile to sperm and eggs",
+   "A soft pouch lines the vagina and catches the semen",
+   "A dome covers the cervix and blocks sperm entry",
+   "Estrogen alone thins the endometrium to trap sperm"
+  ],
+  "why": "The pill's hormones give negative feedback on the hypothalamus and pituitary. Without an FSH and LH surge, no follicle matures and no egg is released."
+ },
+ {
+  "id": "q7t9arrs",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "What is the active ingredient in most spermicides?",
+  "a": "Nonoxynol-9",
+  "d": [
+   "Levonorgestrel",
+   "Ethinyl estradiol",
+   "Copper",
+   "Medroxyprogesterone",
+   "Polyurethane"
+  ],
+  "why": "Nonoxynol-9 is a detergent that disrupts sperm membranes. Frequent use can irritate the vagina and raise HIV risk."
+ },
+ {
+  "id": "q25ev6o7",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Which method on the contraceptive table has the highest typical-use failure rate, about 21–28%?",
+  "a": "Spermicide",
+  "d": [
+   "Male condom",
+   "Combined oral pill",
+   "Copper IUD",
+   "Hormonal IUD",
+   "Hormonal implant"
+  ],
+  "why": "Spermicide alone fails for roughly a quarter of users in a year. It works best combined with a barrier such as a condom or diaphragm."
+ },
+ {
+  "id": "qa2vdjqx",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Stacy cannot use any hormonal method and wants at least 5 years of protection in a monogamous relationship. Which method fits best?",
+  "a": "Copper IUD",
+  "d": [
+   "Hormonal IUD",
+   "Combined oral pill",
+   "Depo-Provera injection",
+   "Hormonal implant",
+   "Vaginal ring"
+  ],
+  "why": "The copper IUD is hormone-free, over 99% effective and lasts 10 years or more."
+ },
+ {
+  "id": "q82h2iqr",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Greg is 43, single, sure he never wants children, and about to start dating. What is the best advice?",
+  "a": "Vasectomy, plus condoms for STI protection",
+  "d": [
+   "Vasectomy alone, since it also blocks STIs",
+   "Spermicide alone, since it is cheap and easy",
+   "Withdrawal, since he is not monogamous",
+   "Condoms only when a partner asks for one",
+   "A copper IUD for each of his new partners"
+  ],
+  "why": "A vasectomy is permanent contraception but gives no protection from infections, so he still needs condoms with new partners."
+ },
+ {
+  "id": "qbe1en96",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Monique forgets daily pills and may want a child in about a year. Which method should she avoid, and why?",
+  "a": "The Depo-Provera shot, because fertility can be slow to return",
+  "d": [
+   "The copper IUD, because fertility can be slow to return",
+   "The hormonal implant, because it must be taken daily",
+   "The hormonal IUD, because it lasts only one month",
+   "Condoms, because they delay ovulation for a year",
+   "The diaphragm, because it scars the cervix over time"
+  ],
+  "why": "An IUD or implant needs no daily action and fertility returns quickly after removal. After the Depo shot, ovulation can take many months to resume."
+ },
+ {
+  "id": "q3snqadp",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Leslie is breastfeeding and wants birth control without condoms. Why is a non-hormonal method such as the copper IUD a good choice?",
+  "a": "Hormones can pass into breast milk",
+  "d": [
+   "Breastfeeding makes condoms less effective",
+   "Copper increases the supply of breast milk",
+   "Hormonal methods cannot work after a birth",
+   "Prolactin destroys the hormones in the pill",
+   "IUD hormones would trigger early labor"
+  ],
+  "why": "The handout notes that these hormones are secreted in milk, and estrogen can also reduce milk supply. A copper IUD avoids both problems."
+ },
+ {
+  "id": "qamaglca",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Which structure is cut and sealed in a vasectomy?",
+  "a": "Ductus deferens",
+  "d": [
+   "Epididymis",
+   "Ejaculatory duct",
+   "Urethra",
+   "Seminiferous tubule",
+   "Spermatic artery"
+  ],
+  "why": "Cutting each ductus deferens keeps sperm out of the semen. Semen volume barely changes because the glands still add their fluid."
+ },
+ {
+  "id": "q36hp96k",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "Alex has many sexual partners. What is the most important recommendation?",
+  "a": "Condoms every time, plus regular STI testing",
+  "d": [
+   "An IUD alone, since it is over 99% effective",
+   "The pill alone, taken at the same time daily",
+   "Spermicide alone, applied before each partner",
+   "A vasectomy alone, since it is permanent",
+   "A diaphragm alone, refitted every year"
+  ],
+  "why": "With multiple partners the main risk is infection, and only condoms reduce it. A second method such as an IUD or implant can be added for pregnancy prevention."
+ },
+ {
+  "id": "qblu78c4",
+  "topic": "Sperm & egg pathways and contraception",
+  "q": "How effective is an IUD, and how long does one last?",
+  "a": "Over 99% effective, lasting 3–12 years",
+  "d": [
+   "About 87% effective, lasting one month",
+   "About 93% effective, taken at the same time daily",
+   "Over 99% effective, lasting 3 months",
+   "About 79% effective, used at each act",
+   "Fully effective and never removable"
+  ],
+  "why": "IUDs are among the most effective reversible methods. Hormonal IUDs last about 3–8 years and copper IUDs 10 years or more."
+ },
+ {
+  "id": "qcpmlm64",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "What is the purpose of the cortical reaction?",
+  "a": "It blocks polyspermy so only one sperm fertilizes the egg",
+  "d": [
+   "It dissolves the zona pellucida so the embryo can implant",
+   "It lets the sperm digest a path through the corona radiata",
+   "It completes meiosis I and releases the first polar body",
+   "It draws more sperm toward the egg by chemotaxis",
+   "It fuses the sperm and egg nuclei into one zygote"
+  ],
+  "why": "A second sperm would give the zygote an extra set of chromosomes. The cortical reaction changes the zona so no more sperm can bind or enter."
+ },
+ {
+  "id": "q1uh2v6y",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "Which ion floods the egg's cytoplasm after sperm fusion and triggers release of the cortical granules?",
+  "a": "Calcium",
+  "d": [
+   "Sodium",
+   "Potassium",
+   "Chloride",
+   "Magnesium",
+   "Hydrogen"
+  ],
+  "why": "Sperm fusion releases calcium from the egg's endoplasmic reticulum. The calcium wave makes cortical granules fuse with the membrane and empty their enzymes."
+ },
+ {
+  "id": "q41hxfi2",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "What do the proteases released from the cortical granules do?",
+  "a": "Clip the sperm-binding receptors off the zona pellucida",
+  "d": [
+   "Harden the zona pellucida by cross-linking its proteins",
+   "Digest the sperm tail so the nucleus can enter",
+   "Break down the corona radiata around the egg",
+   "Pump calcium back out of the egg's cytoplasm",
+   "Dissolve the egg's own plasma membrane"
+  ],
+  "why": "Proteases cut the zona proteins that sperm bind to, so sperm still attached fall off and new ones cannot attach."
+ },
+ {
+  "id": "q72ixfj3",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "What do the peroxidases released from the cortical granules do?",
+  "a": "Harden the zona pellucida by cross-linking its proteins",
+  "d": [
+   "Clip the sperm-binding receptors off the zona pellucida",
+   "Soften the zona pellucida so that more sperm can enter",
+   "Release calcium from the endoplasmic reticulum",
+   "Digest the acrosome of the fertilizing sperm",
+   "Trigger meiosis II in the nearby polar body"
+  ],
+  "why": "Peroxidases cross-link zona proteins, turning the zona into a hardened fertilization membrane that sperm cannot penetrate."
+ },
+ {
+  "id": "qb6emg7l",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "In what order does a sperm pass through the layers around the oocyte?",
+  "a": "Corona radiata, then zona pellucida, then oocyte membrane",
+  "d": [
+   "Zona pellucida, then corona radiata, then oocyte membrane",
+   "Oocyte membrane, then zona pellucida, then corona radiata",
+   "Corona radiata, then oocyte membrane, then zona pellucida",
+   "Zona pellucida, then oocyte membrane, then corona radiata",
+   "Oocyte membrane, then corona radiata, then zona pellucida"
+  ],
+  "why": "The corona radiata is the outer layer of follicle cells. Beneath it is the glycoprotein zona pellucida, then the oocyte's plasma membrane."
+ },
+ {
+  "id": "q1bpcfud",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "What is the acrosome?",
+  "a": "A cap of enzymes covering the sperm head",
+  "d": [
+   "A coil of mitochondria in the midpiece that powers the tail",
+   "A granule under the egg membrane that hardens the zona",
+   "A layer of follicle cells around the ovulated egg",
+   "A cavity in the blastocyst",
+   "A polar body released when meiosis II finishes"
+  ],
+  "why": "The acrosome is a lysosome-like cap. Its enzymes break down the zona pellucida so the sperm can reach the oocyte membrane."
+ },
+ {
+  "id": "qaktmscf",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "Why would a strongly acidic substance such as lemon juice act as a spermicide?",
+  "a": "Sperm are immobilized and killed by a low pH",
+  "d": [
+   "Acid dissolves the egg's zona pellucida",
+   "Acid thickens the endometrium against sperm",
+   "Sperm swim faster and burn out at a low pH",
+   "Acid suppresses the release of FSH and LH",
+   "A low pH sets off the cortical reaction early"
+  ],
+  "why": "Sperm need a slightly alkaline environment, which is why semen buffers the acidic vagina. Strong acid stops their motility."
+ },
+ {
+  "id": "q50qn5gq",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "What does the sperm-count graph (Levine et al.) show for unselected Western men between 1973 and 2011?",
+  "a": "A fall from about 99 to 47 million/mL, a 52.4% decline",
+  "d": [
+   "A rise from about 47 to 99 million/mL, a 52.4% increase",
+   "A fall from about 99 to 87 million/mL, a 12.4% decline",
+   "A steady level near 70 million/mL across all years",
+   "A fall from about 150 to 99 million/mL, a 34% decline",
+   "A fall to zero in most of the men tested by 2011"
+  ],
+  "why": "Sperm concentration roughly halved over about four decades in men from North America, Europe and Australia who were not selected for fertility."
+ },
+ {
+  "id": "q6h249o5",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "On the sperm-count graph, which group showed the steepest decline?",
+  "a": "Unselected Western men",
+  "d": [
+   "Fertile Western men",
+   "Unselected men from other regions",
+   "Fertile men from other regions",
+   "All four groups fell equally",
+   "No group showed any decline"
+  ],
+  "why": "The bold line for unselected Western men drops the most. Men from other regions showed no clear decline, though far less data existed for them."
+ },
+ {
+  "id": "q6o19cxh",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "Which causes are most often proposed for the decline shown on the sperm-count graph?",
+  "a": "Chemical exposure, obesity and smoking",
+  "d": [
+   "Higher testosterone levels from better nutrition",
+   "Widespread vasectomy among the sampled men",
+   "Colder average scrotal temperatures since 1973",
+   "A single gene mutation that spread after 1973",
+   "Use of the combined oral pill by male partners"
+  ],
+  "why": "The study did not test causes, but environmental and lifestyle factors such as BPA, pesticides, obesity and smoking are the leading suspects."
+ },
+ {
+  "id": "qw6d5c0u",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "Which female structure is homologous to the penis?",
+  "a": "Clitoris",
+  "d": [
+   "Labium majus",
+   "Bartholin's gland",
+   "Skene's gland",
+   "Ovary",
+   "Vagina"
+  ],
+  "why": "Both are erectile organs with dense sensory endings, and both develop from the genital tubercle."
+ },
+ {
+  "id": "q1jhji6o",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "Which female structure is homologous to the scrotum?",
+  "a": "Labia majora",
+  "d": [
+   "Labia minora",
+   "Clitoris",
+   "Ovaries",
+   "Vagina",
+   "Skene's glands"
+  ],
+  "why": "Both are protective skin folds that develop from the labioscrotal swellings."
+ },
+ {
+  "id": "q1wtl680",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "Which female glands are homologous to the prostate?",
+  "a": "Skene's glands",
+  "d": [
+   "Bartholin's glands",
+   "Ovaries",
+   "Labia majora",
+   "Mammary glands",
+   "Endometrial glands"
+  ],
+  "why": "Skene's (paraurethral) glands sit beside the urethra and, like the prostate, develop from the urogenital sinus."
+ },
+ {
+  "id": "q8fbltw9",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "Which female glands are homologous to the male bulbourethral glands?",
+  "a": "Bartholin's glands",
+  "d": [
+   "Skene's glands",
+   "Seminal vesicles",
+   "Mammary glands",
+   "Endometrial glands",
+   "Ovarian follicles"
+  ],
+  "why": "Bartholin's (greater vestibular) glands and the bulbourethral glands both secrete lubricating mucus during arousal and both come from the urogenital sinus."
+ },
+ {
+  "id": "qavz2ttz",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "From which embryonic structure do both the penis and the clitoris develop?",
+  "a": "Genital tubercle",
+  "d": [
+   "Gonadal ridge",
+   "Urogenital sinus",
+   "Labioscrotal swellings",
+   "Neural crest",
+   "Yolk sac"
+  ],
+  "why": "The genital tubercle elongates into the penis under the influence of androgens. Without them it forms the clitoris."
+ },
+ {
+  "id": "qbkg9yz8",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "From which embryonic structure do both the testes and the ovaries develop?",
+  "a": "Gonadal ridge",
+  "d": [
+   "Genital tubercle",
+   "Urogenital sinus",
+   "Labioscrotal swellings",
+   "Notochord",
+   "Amnion"
+  ],
+  "why": "The gonads start as identical gonadal (genital) ridges. They become testes if the SRY gene is present and ovaries if it is not."
+ },
+ {
+  "id": "q4i2qx79",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "A genetic condition causes the prostate to develop incompletely. Which structure would you predict is affected in a daughter who inherits it?",
+  "a": "Skene's glands, the homologue of the prostate",
+  "d": [
+   "Bartholin's glands, the homologue of the prostate",
+   "The clitoris, the homologue of the prostate",
+   "The ovaries, the homologue of the prostate",
+   "The labia majora, the homologue of the prostate",
+   "The uterus, the homologue of the prostate"
+  ],
+  "why": "Homologous parts share the same embryonic tissue, so a gene affecting prostate development would be expected to affect Skene's glands, reducing secretions around the urethral opening."
+ },
+ {
+  "id": "q3f5q9rq",
+  "topic": "Fertilization, cortical reaction & homologues",
+  "q": "What does it mean to say two reproductive parts are homologous?",
+  "a": "They share an embryonic origin",
+  "d": [
+   "They have exactly the same adult function",
+   "They are found in the same body region",
+   "They are controlled by the same hormone",
+   "They are the same size in both sexes",
+   "They are present in only one sex"
+  ],
+  "why": "Homologues share a developmental origin. Their adult form and function can differ, as with the scrotum and labia majora."
+ },
+ {
+  "id": "q8irk181",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What does the ectoderm commonly form?",
+  "a": "Nervous system and epidermis",
+  "d": [
+   "Muscle, bone, blood and fat",
+   "Digestive tract lining and liver",
+   "Respiratory lining and pancreas",
+   "Heart, kidneys and blood vessels",
+   "Placenta and umbilical cord"
+  ],
+  "why": "Ectoderm is the outer germ layer. It forms the epidermis and the whole nervous system."
+ },
+ {
+  "id": "qab74za5",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What does the mesoderm commonly form?",
+  "a": "Muscle, bone, blood and connective tissue",
+  "d": [
+   "Nervous system and outer skin layer",
+   "Digestive tract lining, liver and pancreas",
+   "Respiratory lining and thyroid follicles",
+   "Brain, spinal cord and melanocytes",
+   "Bladder lining and intestinal epithelium"
+  ],
+  "why": "Mesoderm is the middle germ layer. It forms the muscles, skeleton, blood, vessels, kidneys and connective tissues."
+ },
+ {
+  "id": "q1ivvq5t",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What does the endoderm commonly form?",
+  "a": "Gut and airway linings, liver, pancreas",
+  "d": [
+   "Nervous system and outer skin layer",
+   "Skeletal muscle, bone and dense tissue",
+   "Heart, blood vessels and red blood cells",
+   "Epidermis, hair, nails and neurons",
+   "Kidney tubules, fat and cartilage"
+  ],
+  "why": "Endoderm is the inner germ layer. It lines the gut and airways and forms the glands that bud from them."
+ },
+ {
+  "id": "q4e3d88w",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which of these mature cell types comes from mesoderm?",
+  "a": "Red blood cell",
+  "d": [
+   "Neuron",
+   "Hepatocyte",
+   "Epidermal keratinocyte",
+   "Alveolar type I cell",
+   "Pancreatic beta cell"
+  ],
+  "why": "Blood cells come from mesoderm. Neurons and keratinocytes are ectodermal; hepatocytes, alveolar cells and beta cells are endodermal."
+ },
+ {
+  "id": "q7l5ra3w",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which of these mature cell types comes from ectoderm?",
+  "a": "Astrocyte",
+  "d": [
+   "Osteocyte",
+   "Macrophage",
+   "Goblet cell",
+   "Skeletal muscle fiber",
+   "Thyroid follicular cell"
+  ],
+  "why": "Astrocytes are glial cells of the central nervous system, which is ectodermal. Bone, muscle and macrophages are mesodermal; goblet and thyroid cells are endodermal."
+ },
+ {
+  "id": "q8mx4smz",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which lineage correctly traces a bladder epithelial cell back to the embryo?",
+  "a": "Endoderm → urogenital sinus → basal urothelial cell → mature urothelial cell",
+  "d": [
+   "Mesoderm → urogenital sinus → basal urothelial cell → mature urothelial cell",
+   "Ectoderm → neural crest → basal urothelial cell → mature urothelial cell",
+   "Endoderm → foregut → hepatoblast → mature urothelial cell",
+   "Mesoderm → hemangioblast → myeloid cell → mature urothelial cell",
+   "Ectoderm → surface ectoderm → keratinocyte → mature urothelial cell"
+  ],
+  "why": "The bladder lining (urothelium) comes from the endoderm of the urogenital sinus. Its basal cells renew the stretchable, waterproof surface layer."
+ },
+ {
+  "id": "q9a95grw",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which sequence shows early development in the correct order?",
+  "a": "Zygote, 2-cell, 8-cell, morula, blastocyst, implantation",
+  "d": [
+   "Zygote, 2-cell, 8-cell, blastocyst, morula, implantation",
+   "Zygote, morula, 2-cell, 8-cell, blastocyst, implantation",
+   "Zygote, 2-cell, 8-cell, morula, implantation, blastocyst",
+   "Blastocyst, zygote, 2-cell, 8-cell, morula, implantation",
+   "Zygote, 2-cell, morula, 8-cell, blastocyst, implantation"
+  ],
+  "why": "Cleavage takes the zygote through the 2-, 4- and 8-cell stages to a solid morula. It then hollows into a blastocyst, which implants."
+ },
+ {
+  "id": "q8h7oxht",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which group of blastocyst cells gives rise to the embryo itself?",
+  "a": "Inner cell mass",
+  "d": [
+   "Trophoblast",
+   "Blastocoel",
+   "Zona pellucida",
+   "Corona radiata",
+   "Outer cell layer"
+  ],
+  "why": "The inner cell mass (embryoblast) becomes the embryo. The outer trophoblast forms the embryonic part of the placenta."
+ },
+ {
+  "id": "qcjad7rr",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What does the trophoblast of the blastocyst go on to form?",
+  "a": "Part of the placenta",
+  "d": [
+   "The embryo's nervous system",
+   "The amniotic fluid itself",
+   "The mother's endometrium",
+   "The embryo's three germ layers",
+   "The embryo's first blood cells"
+  ],
+  "why": "Trophoblast cells invade the endometrium during implantation, form the chorion and placenta, and secrete hCG."
+ },
+ {
+  "id": "q89ch878",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What happens during early cleavage?",
+  "a": "Cell number rises, cell size falls, total volume stays the same",
+  "d": [
+   "Cell number rises, cell size rises, total volume rises",
+   "Cell number rises, cell size stays the same, total volume doubles",
+   "Cell number stays the same, cell size falls, total volume falls",
+   "Cell number falls, cell size rises, total volume stays the same",
+   "Cell number rises, cell size falls, total volume falls by half"
+  ],
+  "why": "Cleavage divisions have no growth phase, so the same cytoplasm is split into more and smaller cells inside the zona pellucida."
+ },
+ {
+  "id": "qa6peaep",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which hormone do pregnancy tests detect?",
+  "a": "hCG",
+  "d": [
+   "LH",
+   "FSH",
+   "GnRH",
+   "PTH",
+   "ADH"
+  ],
+  "why": "Human chorionic gonadotropin is secreted by the trophoblast after implantation. It keeps the corpus luteum making progesterone."
+ },
+ {
+  "id": "q3rpoarr",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which hormone is the primary trigger of labor contractions?",
+  "a": "Oxytocin",
+  "d": [
+   "Progesterone",
+   "Prolactin",
+   "hCG",
+   "Relaxin",
+   "Estrogen"
+  ],
+  "why": "Oxytocin from the posterior pituitary makes the myometrium contract, in a positive feedback loop driven by stretch of the cervix."
+ },
+ {
+  "id": "q6chltt6",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What is the first stage of labor?",
+  "a": "Dilation",
+  "d": [
+   "Expulsion",
+   "Placental delivery",
+   "Implantation",
+   "Cleavage",
+   "Gestation"
+  ],
+  "why": "Labor has three stages: dilation of the cervix, expulsion of the baby, and the placental stage."
+ },
+ {
+  "id": "q3s08s1a",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What does the afterbirth consist of?",
+  "a": "The placenta and all fetal membranes",
+  "d": [
+   "The newborn and the umbilical cord",
+   "The amniotic fluid released in labor",
+   "The cervix once it is fully dilated",
+   "The uterine lining shed each month",
+   "The first milk produced after birth"
+  ],
+  "why": "The afterbirth is delivered in the third stage of labor: the placenta with the attached amnion, chorion and cord."
+ },
+ {
+  "id": "q2fvqu3h",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What is an ectopic pregnancy?",
+  "a": "Implantation outside the uterus, most often in a uterine tube",
+  "d": [
+   "Implantation low in the uterus, covering the cervix",
+   "Loss of the pregnancy within the first 20 weeks",
+   "Fertilization of two eggs by two different sperm",
+   "Splitting of one zygote into two identical embryos",
+   "Birth of the baby before 37 weeks of gestation"
+  ],
+  "why": "Most ectopic pregnancies are in the uterine tube, which cannot stretch to hold a growing embryo and may rupture."
+ },
+ {
+  "id": "q6umfoa4",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What is a miscarriage?",
+  "a": "Pregnancy loss before 20 weeks",
+  "d": [
+   "Loss of a pregnancy after 30 weeks",
+   "Implantation outside of the uterus",
+   "Birth before the due date at 40 weeks",
+   "Failure of the egg to be fertilized",
+   "Delivery of the placenta before the baby"
+  ],
+  "why": "A miscarriage (spontaneous abortion) is a loss before 20 weeks. A loss after that point is called a stillbirth."
+ },
+ {
+  "id": "q4hf35dl",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "How do identical twins arise?",
+  "a": "One egg is fertilized by one sperm, then splits in two",
+  "d": [
+   "Two eggs are fertilized by two different sperm",
+   "One egg is fertilized by two different sperm",
+   "Two eggs are fertilized by the same single sperm",
+   "One egg and one polar body are both fertilized",
+   "Two blastocysts fuse into one single embryo"
+  ],
+  "why": "Identical (monozygotic) twins come from one zygote that splits. Fraternal twins come from two separate eggs and sperm."
+ },
+ {
+  "id": "q38dl8hi",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "After how many weeks is the developing baby called a fetus rather than an embryo?",
+  "a": "8 weeks",
+  "d": [
+   "2 weeks",
+   "4 weeks",
+   "12 weeks",
+   "20 weeks",
+   "40 weeks"
+  ],
+  "why": "The embryonic period, when the organs form, lasts through week 8. From week 9 until birth it is the fetal period."
+ },
+ {
+  "id": "q7tz4qun",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "Which fluid-filled sac directly surrounds and cushions the embryo?",
+  "a": "Amnion",
+  "d": [
+   "Chorion",
+   "Placenta",
+   "Yolk sac",
+   "Allantois",
+   "Endometrium"
+  ],
+  "why": "The amnion encloses the embryo in amniotic fluid, which absorbs shock and allows free movement."
+ },
+ {
+  "id": "q9oc34y8",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "About when does implantation occur?",
+  "a": "About 6–7 days after ovulation",
+  "d": [
+   "Within 1 hour of ovulation",
+   "About 24 hours after ovulation",
+   "About 14 days after ovulation",
+   "About 1 month after ovulation",
+   "About 2–3 days after ovulation"
+  ],
+  "why": "The blastocyst reaches the uterus around day 4–5 and begins burrowing into the endometrium about a week after ovulation."
+ },
+ {
+  "id": "qd0b0kfu",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "How long is an average pregnancy, and how is it divided?",
+  "a": "40 weeks, divided into 3 trimesters",
+  "d": [
+   "36 weeks, divided into 3 trimesters",
+   "40 weeks, divided into 4 trimesters",
+   "30 weeks, divided into 2 trimesters",
+   "52 weeks, divided into 4 trimesters",
+   "28 weeks, divided into 3 trimesters"
+  ],
+  "why": "Pregnancy is counted as 40 weeks from the last menstrual period, split into three trimesters of about 13 weeks."
+ },
+ {
+  "id": "q91pd60t",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What is the main job of the placenta?",
+  "a": "It exchanges oxygen, nutrients and wastes between mother and baby",
+  "d": [
+   "It cushions the baby in a sac of fluid that absorbs shock",
+   "It produces the oxytocin that starts labor contractions",
+   "It mixes maternal and fetal blood together in one vessel",
+   "It stores the baby's first red blood cells until birth",
+   "It anchors the ovary to the wall of the uterus"
+  ],
+  "why": "Maternal and fetal blood come close together in the placenta but do not mix. Gases, nutrients and wastes diffuse between them, and the umbilical cord links the placenta to the baby."
+ },
+ {
+  "id": "q4y4pjqi",
+  "topic": "Germ layers, early development & pregnancy",
+  "q": "What is cell differentiation?",
+  "a": "Cells becoming more specialized",
+  "d": [
+   "Cells dividing rapidly without growing in size",
+   "Cells fusing their nuclei to form a zygote",
+   "Cells burrowing into the endometrium",
+   "Cells halving their chromosome number",
+   "Cells moving from the ovary to the uterus"
+  ],
+  "why": "Every cell descends from the zygote. Differentiation turns stem cells into germ layers, then progenitors, then specialized mature cells."
  }
 ];

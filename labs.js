@@ -13,5 +13,9 @@ window.LABS = [
   { name: 'Digestive Physiology & Accessory Organs', short: 'Digestive Physiology',
     topics: ['Chemical digestion (enzyme lab)', 'Small intestine, liver, gallbladder & pancreas'] },
   { name: 'Anatomy of Urinary Disease', short: 'Urinary Disease',
-    topics: ['Kidney anatomy & blood flow', 'Kidney diseases', 'Bladder & urethra'] }
+    topics: ['Kidney anatomy & blood flow', 'Kidney diseases', 'Bladder & urethra'] },
+  { name: 'Reproductive System', short: 'Reproductive',
+    topics: ['Reproductive anatomy (male & female)', 'Mitosis, meiosis & gametogenesis', 'Sperm & egg pathways and contraception'] },
+  { name: 'Fertilization & Development', short: 'Fertilization & Development',
+    topics: ['Fertilization, cortical reaction & homologues', 'Germ layers, early development & pregnancy'] }
 ];
