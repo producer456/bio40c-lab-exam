@@ -5,9 +5,8 @@ All images used in the station practice come from Wikimedia Commons under free l
 | File | Source | Author | License | Changes |
 |---|---|---|---|---|
 | `img/adrenal.jpg` | [Adrenal gland (cortex).JPG](https://commons.wikimedia.org/wiki/File:Adrenal_gland_(cortex).JPG) | Jpogi at English Wikipedia | Public domain | resized |
-| `img/blastocyst.jpg` | [Blastocyst, day 5.JPG](https://commons.wikimedia.org/wiki/File:Blastocyst,_day_5.JPG) | Ekem at English Wikipedia | Public domain | resized; text labels replaced with numbers |
 | `img/blastocyst.jpg` | [Diagram of Blastocyst stage.png](https://commons.wikimedia.org/wiki/File:Diagram_of_Blastocyst_stage.png) | Zachary Wilson / CK-12 Foundation | CC BY-SA 3.0 | resized; text labels replaced with numbers |
-| `img/crystals.jpg` | [Urine crystals comparison.png](https://commons.wikimedia.org/wiki/File:Urine_crystals_comparison.png) | Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.- using source i | CC BY 4.0 | resized; text labels replaced with letters |
+| `img/crystals.jpg` | [Urine crystals comparison.png](https://commons.wikimedia.org/wiki/File:Urine_crystals_comparison.png) | Mikael Häggström, M.D. | CC BY 4.0 | resized; text labels replaced with letters |
 | `img/female.jpg` | [Scheme female reproductive system-number-full.svg](https://commons.wikimedia.org/wiki/File:Scheme_female_reproductive_system-number-full.svg) | Jmarchn | CC BY-SA 3.0 | resized |
 | `img/glomerulus.jpg` | [Glomerulus pas.JPG](https://commons.wikimedia.org/wiki/File:Glomerulus_pas.JPG) | Unknown | Copyrighted free use | resized |
 | `img/jejunum.jpg` | [Jejunum histology.jpg](https://commons.wikimedia.org/wiki/File:Jejunum_histology.jpg) | Netha Hussain | CC BY-SA 3.0 | resized |
