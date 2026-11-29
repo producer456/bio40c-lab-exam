@@ -19,7 +19,12 @@
   var best = load('best', {});          // station id -> {got, of}
   var answers = load('answers', {});    // station id -> [text per task]
   var selSet = load('set', SETS[0].key);
-  var timed = load('timed', true);
+  var timed = load('timed', true) !== false;
+  // saved state can be stale (a set that no longer exists) or damaged; never let it break the page
+  function plain(o) { return o && typeof o === 'object' && !Array.isArray(o); }
+  if (!plain(best)) best = {};
+  if (!plain(answers)) answers = {};
+  if (selSet !== 'all' && !SETS.some(function (s) { return s.key === selSet; })) selSet = SETS[0].key;
   var run = null;                       // {ids, i, ticks:{id:[[bool]]}, revealed:{id:true}}
   var timer = null, left = 0;
 
@@ -56,7 +61,7 @@
   $('timed').onchange = function () { timed = this.checked; save('timed', timed); renderStart(); };
 
   /* ---------- running a station ---------- */
-  function begin(ids) { run = { ids: ids, i: 0, ticks: {}, revealed: {} }; showStation(); }
+  function begin(ids) { if (!ids.length) return; run = { ids: ids, i: 0, ticks: {}, revealed: {} }; showStation(); }
   function fmt(s) { var m = Math.floor(Math.abs(s) / 60), x = Math.abs(s) % 60; return (s < 0 ? '+' : '') + m + ':' + (x < 10 ? '0' : '') + x; }
   function tick() {
     left--; var t = $('st-timer');
@@ -124,7 +129,7 @@
   function showStation() {
     stopTimer();
     var s = byId(run.ids[run.i]), revealed = !!run.revealed[s.id];
-    if (!answers[s.id]) answers[s.id] = [];
+    if (!Array.isArray(answers[s.id])) answers[s.id] = [];
     if (!run.ticks[s.id]) run.ticks[s.id] = s.tasks.map(function (t) { return t.pts.map(function () { return false; }); });
     $('st-head').textContent = 'Station ' + (run.i + 1) + ' of ' + run.ids.length;
     $('st-labtag').textContent = s.lab;
@@ -174,13 +179,20 @@
     return { got: got, of: of };
   }
   $('st-check').onclick = function () { var s = byId(run.ids[run.i]); run.revealed[s.id] = true; showStation(); };
-  $('st-next').onclick = function () {
-    var s = byId(run.ids[run.i]), sc = score(s);
-    if (!best[s.id] || sc.got >= best[s.id].got) { best[s.id] = sc; save('best', best); }
+  function bank(s) {   // a checked station counts toward the best score and its answers are finished with
+    var sc = score(s), b = best[s.id];
+    if (!b || typeof b.got !== 'number' || b.of !== sc.of || sc.got >= b.got) { best[s.id] = sc; save('best', best); }
     answers[s.id] = []; save('answers', answers);
+  }
+  $('st-next').onclick = function () {
+    bank(byId(run.ids[run.i]));
     if (++run.i < run.ids.length) showStation(); else results();
   };
-  $('st-quit').onclick = function () { stopTimer(); renderStart(); show('s-start'); };
+  $('st-quit').onclick = function () {
+    var s = byId(run.ids[run.i]);
+    if (s && run.revealed[s.id]) bank(s);
+    stopTimer(); renderStart(); show('s-start');
+  };
 
   /* ---------- results ---------- */
   function results() {
